@@ -379,17 +379,6 @@
 <p class="bench-note">Figures come from published third-party studies. They are not AI Smartr client results, and the 171% is the return executives expected, based on a survey. Sources: <a href="https://www.pagerduty.com/resources/ai/learn/companies-expecting-agentic-ai-roi-2025/" rel="noopener" target="_blank">PagerDuty and Wakefield Research, agentic AI survey (2025)</a>, <a href="https://claude.com/resources/guides/the-2026-state-of-ai-agents-report" rel="noopener" target="_blank">Anthropic, State of AI Agents report (2026)</a>, <a href="https://fin.ai/learn/roi-ai-customer-service-agents-benchmarks" rel="noopener" target="_blank">Fin, AI customer service benchmarks</a>, <a href="https://www.onecavo.com/wp-content/uploads/2015/11/MIT-InsideSales.com_Lead-Response-Management.pdf" rel="noopener" target="_blank">InsideSales.com and MIT (2007)</a>.</p>
 
 
-<section class="ind-section alt" id="book">
-  <div class="ind-inner ind-book">
-    <div class="ind-book-copy">
-      <p class="section-eyebrow">Book A Time</p>
-      <h2 class="section-title">Free 30-Minute<br>Consultation.</h2>
-      <p>No pressure, no pitch. Tell us where the busywork piles up and we'll map the biggest opportunities, what an agent would do, and what it would cost.</p>
-      <img class="ind-book-mascot" src="squid-phone-sketch.webp" width="360" height="689" alt="The AI Smartr mascot on a phone call" loading="lazy" decoding="async">
-    </div>
-    <div id="cal-booking-home" style="min-height:600px;border:1px solid rgba(196,152,43,0.15);border-radius:2px;overflow:hidden;"></div>
-  </div>
-</section>
 
 <section class="ind-section">
   <div class="ind-inner">
@@ -408,6 +397,18 @@
   </div>
 </section>
 
+<section class="ind-section alt" id="book">
+  <div class="ind-inner ind-book">
+    <div class="ind-book-copy">
+      <p class="section-eyebrow">Book A Time</p>
+      <h2 class="section-title">Free 30-Minute<br>Consultation.</h2>
+      <p>No pressure, no pitch. Tell us where the busywork piles up and we'll map the biggest opportunities, what an agent would do, and what it would cost.</p>
+      <img class="ind-book-mascot" src="squid-phone-sketch.webp" width="360" height="689" alt="The AI Smartr mascot on a phone call" loading="lazy" decoding="async">
+    </div>
+    <div id="cal-booking-home" style="min-height:600px;border:1px solid rgba(196,152,43,0.15);border-radius:2px;overflow:hidden;"></div>
+  </div>
+</section>
+
 <section class="cta-section">
   <div class="cta-grid-bg"></div>
   <div class="cta-inner">
@@ -418,6 +419,29 @@
 </section>
 
 </main>
+<dialog id="planner" class="pl" aria-labelledby="pl-title">
+  <div class="pl-sheet">
+    <header class="pl-head">
+      <span class="pl-title" id="pl-title">Your first-agent worksheet</span>
+      <span class="pl-count" aria-live="polite"></span>
+      <button type="button" class="pl-close" aria-label="Close the worksheet">Close</button>
+      <span class="pl-progress" aria-hidden="true"><i></i></span>
+    </header>
+    <div class="pl-main">
+      <aside class="pl-side" aria-label="Your answers so far">
+        <p class="pl-side-h">Notes for the call</p>
+        <ul class="pl-notes"></ul>
+        <img class="pl-squid" src="squid-phone-sketch.webp" width="360" height="689" alt="" loading="lazy" decoding="async">
+      </aside>
+      <div class="pl-body"></div>
+    </div>
+    <footer class="pl-foot">
+      <button type="button" class="pl-back">Back</button>
+      <button type="button" class="pl-next pp-btn">Next</button>
+    </footer>
+  </div>
+</dialog>
+
 <footer class="footer">
   <div class="footer-inner">
     <div class="footer-grid">
@@ -483,5 +507,6 @@ function startCal(){
 <script src="shared.js" defer></script>
 <script src="analytics.js" defer></script>
 <script src="paper.js" defer></script>
+<script src="planner.js" defer></script>
 </body>
 </html>
