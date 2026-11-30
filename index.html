@@ -7,87 +7,15 @@
   <meta name="referrer" content="strict-origin-when-cross-origin" />
   <title>AI Agents for Real Estate, Finance, Legal | AI Smartr</title>
   <meta name="description" content="AI Smartr builds AI agents for real estate, finance, legal, and professional services firms. Book a free 30-minute consultation and find your first agent." />
-  <link rel="preload" as="image" href="mascot.webp" fetchpriority="high" />
   <link rel="icon" type="image/png" href="logo-192.png" />
   <link rel="apple-touch-icon" href="logo-192.png" />
-  <link rel="preload" as="font" type="font/woff2" href="fonts/barlow-condensed-800.woff2" crossorigin />
-  <link rel="preload" as="font" type="font/woff2" href="fonts/outfit-variable.woff2" crossorigin />
+  <link rel="preload" as="font" type="font/woff2" href="fonts/fraunces-latin-wght-normal.woff2" crossorigin />
+  <link rel="preload" as="font" type="font/woff2" href="fonts/instrument-sans-latin-wght-normal.woff2" crossorigin />
   <link rel="preload" as="font" type="font/woff2" href="fonts/dm-mono-500.woff2" crossorigin />
   <link rel="stylesheet" href="shared.css" />
-  <link rel="stylesheet" href="hero.css" />
   <link rel="stylesheet" href="industry.css" />
-  <style>
-    /* STATS */
-    /* SERVICES */
-    .services { background: #0f0f0f; padding: 80px 24px; }
-    .services-inner { max-width: 1200px; margin: 0 auto; }
-
-    .services-list { list-style: none; }
-    .service-row {
-      display: grid; grid-template-columns: 64px 1fr auto;
-      align-items: center; gap: 32px;
-      padding: 28px 0; border-top: 1px solid #1a1a1a;
-      transition: background 0.2s;
-    }
-    .service-row:last-child { border-bottom: 1px solid #1a1a1a; }
-    .service-num {
-      font-family: 'DM Mono', monospace; font-size: 12px; font-weight: 500;
-      letter-spacing: 0.14em; color: var(--gold); opacity: 0.7;
-    }
-    .service-name {
-      font-family: 'Barlow Condensed', sans-serif; font-weight: 700;
-      font-size: 28px; letter-spacing: 0.04em; text-transform: uppercase; color: #fff;
-    }
-    .service-desc { font-size: 14px; color: var(--gray); max-width: 380px; }
-    .service-arrow { font-family: 'Barlow Condensed', sans-serif; font-weight: 600; font-size: 12px; letter-spacing: 0.14em; text-transform: uppercase; color: var(--gold); opacity: 0; transition: opacity 0.2s; }
-    .service-row:hover .service-arrow { opacity: 1; }
-
-
-    /* PRICING TEASER */
-    .price-teaser { background: var(--black); padding: 80px 24px; }
-    .price-teaser-inner { max-width: 1200px; margin: 0 auto; }
-    .price-chips { display: grid; grid-template-columns: repeat(4, 1fr); gap: 16px; margin-bottom: 40px; }
-    .price-chip { background: #111; border: 1px solid #1a1a1a; padding: 28px; }
-    .price-chip-name { font-family: 'DM Mono', monospace; font-size: 11px; letter-spacing: 0.16em; text-transform: uppercase; color: var(--gray); margin-bottom: 10px; }
-    .price-chip-price { font-family: 'Barlow Condensed', sans-serif; font-weight: 800; font-size: 44px; line-height: 1; color: var(--gold); }
-    .price-chip-price small { font-size: 16px; color: var(--gray); font-weight: 600; }
-
-    /* CTA SECTION */
-    .cta-section {
-      background: var(--burg); padding: 100px 24px;
-      position: relative; overflow: hidden; text-align: center;
-    }
-    .cta-grid-bg {
-      position: absolute; inset: 0; opacity: 0.05;
-      background-image: repeating-linear-gradient(0deg, var(--gold) 0, var(--gold) 1px, transparent 1px, transparent 40px),
-        repeating-linear-gradient(90deg, var(--gold) 0, var(--gold) 1px, transparent 1px, transparent 40px);
-    }
-    .cta-inner { position: relative; z-index: 1; max-width: 700px; margin: 0 auto; }
-    .cta-headline {
-      font-family: 'Barlow Condensed', sans-serif; font-weight: 800;
-      font-size: clamp(48px, 7vw, 96px); line-height: 0.9; text-transform: uppercase;
-      color: #fff; margin-bottom: 24px;
-    }
-    .cta-headline span { color: var(--gold); }
-    .cta-sub { font-size: 18px; color: rgba(255,255,255,0.75); margin-bottom: 40px; }
-
-    @media (max-width: 768px) {
-      .price-chips { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px; }
-      .price-chip { padding: 18px; }
-      .price-chip-price { font-size: 32px; }
-      .price-chip-price small { font-size: 13px; }
-    }
-    @media (max-width: 640px) {
-
-      .nav-links.open { display: flex; flex-direction: column; position: fixed; top: 60px; left: 0; right: 0; background: var(--black); padding: 24px; border-bottom: 1px solid #1a1a1a; }
-
-      .stat-row { flex-direction: column; align-items: flex-start; gap: 8px; }
-      .stat-desc { text-align: left; margin-left: 0; }
-      .service-row { grid-template-columns: 48px 1fr; }
-      .service-arrow { display: none; }
-
-    }
-  </style>
+  <link rel="stylesheet" href="paper.css" />
+  <script>document.documentElement.classList.add('js')</script>
   <!-- Open Graph -->
   <meta property="og:type" content="website" />
   <meta property="og:site_name" content="AI Smartr" />
@@ -225,7 +153,7 @@
 }
 </script>
 </head>
-<body>
+<body class="paper">
 <a class="skip-link" href="#main">Skip to content</a>
 
 <nav class="nav">
@@ -249,30 +177,117 @@
 </nav>
 <main id="main">
 
-<section class="vh" id="vh">
-    <div class="vh-embers" id="embers"></div>
-
-  <div class="vh-squid"><img class="vh-squid-art" src="mascot.webp" width="630" height="1300" alt="The AI Smartr gold squid mascot in a cream suit" fetchpriority="high" decoding="async"></div>
-
-
-  <div class="vh-inner">
-    <h1 class="rise">Build<span>Smartr.</span></h1>
-    <p class="vh-rot rise">AI agents for <span class="words" id="words"><b class="on">real estate</b><b>finance</b><b>legal</b><b>professional services</b></span></p>
-    <p class="vh-sub rise">We build agents for real estate, finance, legal, and professional services firms. They handle the grind, and your people make the calls that matter.</p>
-    <div class="vh-ctas rise">
-      <a href="#book" class="btn-go">Book a Free Consultation</a>
+<section class="pp-hero" id="vh">
+  <div class="pp-hero-inner">
+    <img class="pp-squid" src="squid-sketch.webp" width="360" height="709" alt="The AI Smartr gold squid mascot in a cream suit" decoding="async">
+    <div class="pp-copy">
+      <span class="pp-tag ox" aria-hidden="true">Today</span>
+      <h1>Build<span>Smartr.</span></h1>
+      <p class="pp-rot">AI agents for <span class="words" id="words"><b class="on">real estate</b><b>finance</b><b>legal</b><b>professional services</b></span></p>
+      <p class="pp-sub">We build agents for real estate, finance, legal, and professional services firms. They handle the grind, and your people make the calls that matter.</p>
+      <div class="pp-ctas">
+        <a href="#book" class="pp-btn">Book a Free Consultation</a>
+        <a href="#how" class="pp-link">See how it works</a>
+      </div>
+    </div>
+    <div class="pp-art">
+      <div class="pp-art-labels" aria-hidden="true"><span class="pp-tag">How it runs today</span><span class="pp-tag gd">With an agent</span></div>
+      <svg class="dw" viewBox="0 0 600 420" aria-hidden="true" focusable="false">
+  <g>
+    <rect class="pc f" pathLength="1" x="26" y="222" width="128" height="86" transform="rotate(-7 90 265)"/>
+    <rect class="pc f" pathLength="1" x="34" y="214" width="128" height="86" transform="rotate(4 98 257)"/>
+    <rect class="pc f" pathLength="1" x="30" y="206" width="128" height="86" transform="rotate(-2 94 249)"/>
+    <path class="pc" pathLength="1" d="M48 228h86M48 242h70M48 256h80M48 270h52"/>
+    <path class="pc" pathLength="1" d="M14 336h176l-10 44H24z"/>
+    <path class="pc" pathLength="1" d="M34 336l6-22h118l8 22M52 314l4-14h96l4 14"/>
+    <rect class="pc" pathLength="1" x="168" y="128" width="124" height="82" rx="3"/>
+    <path class="pc" pathLength="1" d="M156 214h148l9 14H147z"/>
+    <path class="pc" pathLength="1" d="M180 146h70M180 160h88M180 174h58M180 188h80"/>
+    <rect class="pc" pathLength="1" x="64" y="140" width="34" height="42" rx="4"/>
+    <path class="pc" pathLength="1" d="M98 150c14 0 14 22 0 22M70 132c0-6 6-6 6-12M84 132c0-6 6-6 6-12"/>
+    <rect class="pc f" pathLength="1" x="30" y="40" width="62" height="56" transform="rotate(-6 61 68)"/>
+    <rect class="pc f" pathLength="1" x="112" y="22" width="62" height="56" transform="rotate(5 143 50)"/>
+    <rect class="pc f" pathLength="1" x="196" y="44" width="62" height="56" transform="rotate(-3 227 72)"/>
+    <rect class="pc" pathLength="1" x="196" y="262" width="104" height="96" transform="rotate(4 248 310)"/>
+    <path class="pc" pathLength="1" d="M200 284l100 7M199 306l100 7M198 328l100 7M228 264l-6 92M262 266l-6 92"/>
+    <text class="hand" x="38" y="70" transform="rotate(-6 61 68)">follow up</text>
+    <text class="hand" x="118" y="52" transform="rotate(5 143 50)">call back</text>
+    <text class="hand" x="201" y="75" transform="rotate(-3 227 72)">re-key it</text>
+    <text class="hand" x="182" y="140">Inbox (37)</text>
+  </g>
+  <g>
+    <path class="ik" pathLength="1" d="M296 160C330 150 336 64 378 52"/>
+    <path class="ik" pathLength="1" d="M300 236C340 226 340 80 378 60"/>
+    <path class="ik" pathLength="1" d="M306 318C350 300 344 96 378 68"/>
+    <rect class="ik f" pathLength="1" x="380" y="36" width="200" height="38" rx="2"/>
+    <rect class="ik f" pathLength="1" x="380" y="108" width="200" height="38" rx="2"/>
+    <rect class="ik f" pathLength="1" x="380" y="180" width="200" height="38" rx="2"/>
+    <rect class="ik f" pathLength="1" x="380" y="252" width="200" height="38" rx="2"/>
+    <rect class="ik ox f" pathLength="1" x="380" y="324" width="200" height="38" rx="2"/>
+    <path class="ik" pathLength="1" d="M480 76v28m-5-6 5 6 5-6M480 148v28m-5-6 5 6 5-6M480 220v28m-5-6 5 6 5-6M480 292v28m-5-6 5 6 5-6"/>
+    <path class="ik" pathLength="1" d="M580 199h14v144h-14M590 343l-4-4m4 4-4 4" />
+    <text class="tk" x="480" y="59" text-anchor="middle">Request comes in</text>
+    <text class="tk" x="480" y="131" text-anchor="middle">Read and sort</text>
+    <text class="tk" x="480" y="203" text-anchor="middle">Check your rules</text>
+    <text class="tk" x="480" y="275" text-anchor="middle">Draft the work</text>
+    <text class="tk" x="480" y="347" text-anchor="middle" style="fill:var(--oxblood)">You approve</text>
+  </g>
+</svg>
     </div>
   </div>
-
-  <div class="vh-ticker" aria-hidden="true">
-    <div class="vh-ticker-track">
-      <span>Real Estate</span><span>Finance</span><span>Legal</span><span>Professional Services</span><span>Customer Support</span><span>Sales and Marketing</span><span>Back Office</span><span>IT Operations</span>
-      <span>Real Estate</span><span>Finance</span><span>Legal</span><span>Professional Services</span><span>Customer Support</span><span>Sales and Marketing</span><span>Back Office</span><span>IT Operations</span>
+  <div class="pp-strip" aria-hidden="true"><span>Real Estate</span><span>Finance</span><span>Legal</span><span>Professional Services</span><span>Customer Support</span><span>Sales and Marketing</span><span>Back Office</span><span>IT Operations</span></div>
+</section>
+<section class="ind-section pp-process" id="how">
+  <div class="ind-inner">
+    <div class="ind-head">
+      <p class="section-eyebrow">How It Works</p>
+      <h2 class="section-title">Four Steps.<br>One Clear Plan.</h2>
+    </div>
+    <div class="ind-steps">
+      <div class="ind-step"><span class="pp-tag" aria-hidden="true">Step 01 &middot; Discovery</span><div class="n">1</div><svg class="dw" viewBox="0 0 240 150" aria-hidden="true" focusable="false">
+  <ellipse class="pc" pathLength="1" cx="120" cy="96" rx="64" ry="12"/>
+  <path class="pc" pathLength="1" d="M96 106v32M144 106v32M120 108v34"/>
+  <path class="pc" pathLength="1" d="M22 70c-6 20 0 44 10 54h30M26 96h34l-2 28M30 124v18M58 124v18"/>
+  <path class="pc" pathLength="1" d="M218 70c6 20 0 44-10 54h-30M214 96h-34l2 28M210 124v18M182 124v18"/>
+  <path class="ik" pathLength="1" d="M92 72h18v14h-18zM110 76c6 0 6 8 0 8M132 72h18v14h-18zM150 76c6 0 6 8 0 8"/>
+  <path class="ik" pathLength="1" d="M70 14h60v26H92l-10 10v-10H70z"/>
+  <path class="ik" pathLength="1" d="M140 30h54v24h-12v10l-10-10h-32z"/>
+  <path class="ik" pathLength="1" d="M80 24h40M80 32h28M150 40h34M150 47h22"/>
+</svg><h3>Free call</h3><p>30 minutes. We learn where the hours go and where an agent fits first.</p></div>
+      <div class="ind-step"><span class="pp-tag" aria-hidden="true">Step 02 &middot; Map it</span><div class="n">2</div><svg class="dw" viewBox="0 0 240 150" aria-hidden="true" focusable="false">
+  <rect class="pc" pathLength="1" x="24" y="10" width="192" height="112" rx="2"/>
+  <path class="pc" pathLength="1" d="M60 122l-14 26M180 122l14 26"/>
+  <rect class="pc f" pathLength="1" x="176" y="20" width="28" height="26" transform="rotate(6 190 33)"/>
+  <rect class="pc f" pathLength="1" x="180" y="70" width="28" height="26" transform="rotate(-5 194 83)"/>
+  <path class="pc" pathLength="1" d="M182 30h16M184 37h12M186 80h14M186 87h10"/>
+  <rect class="ik f" pathLength="1" x="38" y="24" width="38" height="20"/>
+  <rect class="ik f" pathLength="1" x="96" y="24" width="38" height="20"/>
+  <rect class="ik f" pathLength="1" x="96" y="82" width="38" height="20"/>
+  <rect class="ik ox f" pathLength="1" x="38" y="82" width="38" height="20"/>
+  <path class="ik" pathLength="1" d="M115 54l10 9-10 9-10-9z"/>
+  <path class="ik" pathLength="1" d="M76 34h20M115 44v10M115 72v10M96 92H76M130 63h22v-29h-18"/>
+</svg><h3>Scope</h3><p>You get a clear plan, a timeline, and a price before anything gets built.</p></div>
+      <div class="ind-step"><span class="pp-tag" aria-hidden="true">Step 03 &middot; Build</span><div class="n">3</div><svg class="dw" viewBox="0 0 240 150" aria-hidden="true" focusable="false">
+  <rect class="pc" pathLength="1" x="40" y="16" width="140" height="92" rx="3"/>
+  <path class="pc" pathLength="1" d="M26 112h168l10 16H16z"/>
+  <path class="pc" pathLength="1" d="M196 86h22v40h-22zM218 94c10 0 10 20 0 20"/>
+  <path class="ik" pathLength="1" d="M64 44l-12 12 12 12M90 44l12 12-12 12M84 40l-14 32"/>
+  <path class="ik" pathLength="1" d="M118 38l5 5 9-10M118 58l5 5 9-10M118 78l5 5 9-10"/>
+  <path class="ik" pathLength="1" d="M140 39h28M140 59h28M140 79h20"/>
+</svg><h3>Build</h3><p>We build and test against your real scenarios. You sign off before launch.</p></div>
+      <div class="ind-step"><span class="pp-tag ox" aria-hidden="true">Step 04 &middot; You decide</span><div class="n">4</div><svg class="dw" viewBox="0 0 240 150" aria-hidden="true" focusable="false">
+  <rect class="pc" pathLength="1" x="30" y="12" width="150" height="122" rx="2"/>
+  <path class="pc" pathLength="1" d="M44 30h60M44 40h40M44 112h122M44 46v66"/>
+  <path class="pc" pathLength="1" d="M52 120h20M80 120h30M120 120h24"/>
+  <path class="ik" pathLength="1" d="M50 100l24-18 20 8 24-26 22 6 18-30"/>
+  <circle class="ik" pathLength="1" cx="74" cy="82" r="3"/><circle class="ik" pathLength="1" cx="118" cy="64" r="3"/><circle class="ik" pathLength="1" cx="158" cy="40" r="3"/>
+  <circle class="ik ox" pathLength="1" cx="196" cy="104" r="26"/>
+  <circle class="ik ox" pathLength="1" cx="196" cy="104" r="21"/>
+  <path class="ik ox" pathLength="1" d="M185 104l8 8 15-17"/>
+</svg><h3>Launch and tune</h3><p>We go live, monitor closely, and tune based on real use.</p></div>
     </div>
   </div>
 </section>
-
-<div class="stripe"></div>
 
 <section class="ind-section">
   <div class="ind-inner">
@@ -363,20 +378,6 @@
 </section>
 <p class="bench-note">Figures come from published third-party studies. They are not AI Smartr client results, and the 171% is the return executives expected, based on a survey. Sources: <a href="https://www.pagerduty.com/resources/ai/learn/companies-expecting-agentic-ai-roi-2025/" rel="noopener" target="_blank">PagerDuty and Wakefield Research, agentic AI survey (2025)</a>, <a href="https://claude.com/resources/guides/the-2026-state-of-ai-agents-report" rel="noopener" target="_blank">Anthropic, State of AI Agents report (2026)</a>, <a href="https://fin.ai/learn/roi-ai-customer-service-agents-benchmarks" rel="noopener" target="_blank">Fin, AI customer service benchmarks</a>, <a href="https://www.onecavo.com/wp-content/uploads/2015/11/MIT-InsideSales.com_Lead-Response-Management.pdf" rel="noopener" target="_blank">InsideSales.com and MIT (2007)</a>.</p>
 
-<section class="ind-section">
-  <div class="ind-inner">
-    <div class="ind-head">
-      <p class="section-eyebrow">How It Works</p>
-      <h2 class="section-title">Four Steps.<br>One Clear Plan.</h2>
-    </div>
-    <div class="ind-steps">
-      <div class="ind-step"><div class="n">1</div><h3>Free call</h3><p>30 minutes. We learn where the hours go and where an agent fits first.</p></div>
-      <div class="ind-step"><div class="n">2</div><h3>Scope</h3><p>You get a clear plan, a timeline, and a price before anything gets built.</p></div>
-      <div class="ind-step"><div class="n">3</div><h3>Build</h3><p>We build and test against your real scenarios. You sign off before launch.</p></div>
-      <div class="ind-step"><div class="n">4</div><h3>Launch and tune</h3><p>We go live, monitor closely, and tune based on real use.</p></div>
-    </div>
-  </div>
-</section>
 
 <section class="ind-section alt" id="book">
   <div class="ind-inner ind-book">
@@ -384,7 +385,7 @@
       <p class="section-eyebrow">Book A Time</p>
       <h2 class="section-title">Free 30-Minute<br>Consultation.</h2>
       <p>No pressure, no pitch. Tell us where the busywork piles up and we'll map the biggest opportunities, what an agent would do, and what it would cost.</p>
-      <img class="ind-book-mascot" src="mascot-phone.webp" width="570" height="1000" alt="The AI Smartr mascot on a phone call" loading="lazy" decoding="async">
+      <img class="ind-book-mascot" src="squid-phone-sketch.webp" width="360" height="689" alt="The AI Smartr mascot on a phone call" loading="lazy" decoding="async">
     </div>
     <div id="cal-booking-home" style="min-height:600px;border:1px solid rgba(196,152,43,0.15);border-radius:2px;overflow:hidden;"></div>
   </div>
@@ -462,11 +463,11 @@ function startCal(){
   if (window.__calStarted) return; window.__calStarted = true;
   Cal("init", { origin: "https://cal.com" });
   Cal("inline", { elementOrSelector: "#cal-booking-home", calLink: "derek-moore-4gqft7/30min", layout: "month_view" });
-  Cal("ui", { theme: "dark", hideEventTypeDetails: true, layout: "month_view", cssVarsPerTheme: { dark: {
-    "cal-bg":"#0A0A0A","cal-bg-muted":"#0f0f0f","cal-bg-emphasis":"#161616","cal-bg-subtle":"#111111","cal-bg-inverted":"#F5F0E8",
-    "cal-border":"rgba(196,152,43,0.12)","cal-border-emphasis":"rgba(196,152,43,0.35)","cal-border-subtle":"rgba(196,152,43,0.07)","cal-border-booker":"rgba(196,152,43,0.12)",
-    "cal-text":"#F5F0E8","cal-text-emphasis":"#FFFFFF","cal-text-subtle":"rgba(245,240,232,0.45)","cal-text-inverted":"#0A0A0A",
-    "cal-brand":"#C4982B","cal-brand-emphasis":"#d4a830","cal-brand-text":"#0A0A0A" } } });
+  Cal("ui", { theme: "light", hideEventTypeDetails: true, layout: "month_view", cssVarsPerTheme: { light: {
+    "cal-bg":"#F5EFE3","cal-bg-muted":"#EDE5D4","cal-bg-emphasis":"#E3D9C6","cal-bg-subtle":"#EDE5D4","cal-bg-inverted":"#1F1A14",
+    "cal-border":"#E3D9C6","cal-border-emphasis":"#B8862B","cal-border-subtle":"#E3D9C6","cal-border-booker":"#E3D9C6",
+    "cal-text":"#1F1A14","cal-text-emphasis":"#1F1A14","cal-text-subtle":"#4A4237","cal-text-inverted":"#F5EFE3",
+    "cal-brand":"#B8862B","cal-brand-emphasis":"#8C6418","cal-brand-text":"#1F1A14" } } });
   if (window.aiBindCal) window.aiBindCal();
 }
 (function(){
@@ -481,6 +482,6 @@ function startCal(){
 </script>
 <script src="shared.js" defer></script>
 <script src="analytics.js" defer></script>
-<script src="hero.js" defer></script>
+<script src="paper.js" defer></script>
 </body>
 </html>
