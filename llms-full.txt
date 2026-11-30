@@ -42,7 +42,6 @@ AI agents for real estate answer every lead within minutes, qualify buyers and r
 171%Avg ROI executives expect from agentic AI (PagerDuty, 2025)
 80%of US tech leaders say agents already deliver measurable impact (Anthropic)
 
-Figures come from published third-party studies. They are not AI Smartr client results, and the 171% is the return executives expected, based on a survey. Sources: InsideSales.com and MIT (2007), InsideSales, Lead Response Study (2021), PagerDuty and Wakefield Research, agentic AI survey (2025), Anthropic, State of AI Agents report (2026).
 
  What We Build
 
@@ -161,7 +160,6 @@ $9.90 vs $2.67Avg vs best-in-class cost per invoice (Ardent, 2026)
 171%Avg ROI executives expect from agentic AI (PagerDuty, 2025)
 80%of US tech leaders say agents already deliver measurable impact (Anthropic)
 
-Figures come from published third-party studies. They are not AI Smartr client results, and the 171% is the return executives expected, based on a survey. Sources: Ardent Partners, AP Metrics that Matter (2026), PagerDuty and Wakefield Research, agentic AI survey (2025), Anthropic, State of AI Agents report (2026).
 
  What We Build
 
@@ -280,7 +278,6 @@ AI agents for law firms handle intake, drafting support, deadlines, and billing 
 171%Avg ROI executives expect from agentic AI (PagerDuty, 2025)
 80%of US tech leaders say agents already deliver measurable impact (Anthropic)
 
-Figures come from published third-party studies. They are not AI Smartr client results, and the 171% is the return executives expected, based on a survey. Sources: Clio, Legal Trends Report, LawGeex, AI vs. lawyers NDA study (2018), PagerDuty and Wakefield Research, agentic AI survey (2025), Anthropic, State of AI Agents report (2026).
 
  What We Build
 
@@ -399,7 +396,6 @@ AI agents for professional services firms take the proposals, onboarding, timesh
 80%of US tech leaders say agents already deliver measurable impact (Anthropic)
 76%Avg support resolution rate, Fin AI Agent (12,000 customers)
 
-Figures come from published third-party studies. They are not AI Smartr client results, and the 171% is the return executives expected, based on a survey. Sources: InsideSales, Lead Response Study (2021), PagerDuty and Wakefield Research, agentic AI survey (2025), Anthropic, State of AI Agents report (2026), Fin, AI customer service benchmarks.
 
  What We Build
 
