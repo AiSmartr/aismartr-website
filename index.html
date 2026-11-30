@@ -16,7 +16,6 @@
   <link rel="stylesheet" href="shared.css" />
   <link rel="stylesheet" href="hero.css" />
   <link rel="stylesheet" href="industry.css" />
-<link rel="stylesheet" href="deep.css" />
   <style>
     /* STATS */
     /* SERVICES */
@@ -226,13 +225,7 @@
 }
 </script>
 </head>
-<body class="deep">
-<div class="deep-water" aria-hidden="true"><i class="dw-surface"></i><i class="dw-mid"></i><i class="dw-glow"></i></div>
-<div class="dw-rays" aria-hidden="true"></div>
-<canvas id="deep-snow" aria-hidden="true"></canvas>
-<div class="deep-companion" aria-hidden="true"><span></span></div>
-<div class="deep-gauge" aria-hidden="true"><span class="g-num">0 m</span><span class="g-bar"><b></b></span><span class="g-zone">Surface</span></div>
-<div class="deep-mobile-depth" aria-hidden="true">0 m</div>
+<body>
 <a class="skip-link" href="#main">Skip to content</a>
 
 <nav class="nav">
@@ -255,9 +248,8 @@
   </div>
 </nav>
 <main id="main">
-<svg class="deep-tentacle" aria-hidden="true" focusable="false"><defs><linearGradient id="tg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#FFD36B" stop-opacity=".25"/><stop offset=".5" stop-color="#C4982B" stop-opacity=".7"/><stop offset="1" stop-color="#FFD36B" stop-opacity=".9"/></linearGradient></defs><path/><circle/><circle/><circle/><circle/><circle/><circle/><circle/><circle/><circle/></svg>
 
-<section class="vh" id="vh" data-depth="0" data-zone="Surface">
+<section class="vh" id="vh">
     <div class="vh-embers" id="embers"></div>
 
   <div class="vh-squid"><img class="vh-squid-art" src="mascot.webp" width="630" height="1300" alt="The AI Smartr gold squid mascot in a cream suit" fetchpriority="high" decoding="async"></div>
@@ -272,7 +264,6 @@
     </div>
   </div>
 
-  <div class="deep-waterline" aria-hidden="true"></div>
   <div class="vh-ticker" aria-hidden="true">
     <div class="vh-ticker-track">
       <span>Real Estate</span><span>Finance</span><span>Legal</span><span>Professional Services</span><span>Customer Support</span><span>Sales and Marketing</span><span>Back Office</span><span>IT Operations</span>
@@ -283,10 +274,9 @@
 
 <div class="stripe"></div>
 
-<section class="ind-section" data-depth="50" data-zone="Who we build for">
-  <div class="ind-inner deep-in">
+<section class="ind-section">
+  <div class="ind-inner">
     <div class="ind-head">
-      <span class="depth-mark" aria-hidden="true">50 m</span>
       <p class="section-eyebrow">Who We Build For</p>
       <h2 class="section-title">Built For Four<br>Industries.</h2>
       <p class="ind-lead">Each industry has its own workflows, systems, and rules. We build for them specifically.</p>
@@ -300,10 +290,9 @@
   </div>
 </section>
 
-<section class="services" data-depth="200" data-zone="What we build">
-  <div class="services-inner deep-in">
+<section class="services">
+  <div class="services-inner">
     <div class="section-header">
-      <span class="depth-mark" aria-hidden="true">200 m</span>
       <p class="section-eyebrow">What We Build</p>
       <h2 class="section-title">Five Ways We<br>Make You Faster.</h2>
     </div>
@@ -352,10 +341,9 @@
   </div>
 </section>
 
-<section class="ind-section alt" id="offers" data-depth="500" data-zone="Ways to start">
-  <div class="ind-inner deep-in">
+<section class="ind-section alt" id="offers">
+  <div class="ind-inner">
     <div class="ind-head">
-      <span class="depth-mark" aria-hidden="true">500 m</span>
       <p class="section-eyebrow">Ways To Start</p>
       <h2 class="section-title">Pick Your<br>Starting Point.</h2>
       <p class="ind-lead">Fixed-price builds, scoped up front. Flat monthly retainers to keep everything running. You get a clear price on the free call before you commit to anything.</p>
@@ -375,10 +363,9 @@
 </section>
 <p class="bench-note">Figures come from published third-party studies. They are not AI Smartr client results, and the 171% is the return executives expected, based on a survey. Sources: <a href="https://www.pagerduty.com/resources/ai/learn/companies-expecting-agentic-ai-roi-2025/" rel="noopener" target="_blank">PagerDuty and Wakefield Research, agentic AI survey (2025)</a>, <a href="https://claude.com/resources/guides/the-2026-state-of-ai-agents-report" rel="noopener" target="_blank">Anthropic, State of AI Agents report (2026)</a>, <a href="https://fin.ai/learn/roi-ai-customer-service-agents-benchmarks" rel="noopener" target="_blank">Fin, AI customer service benchmarks</a>, <a href="https://www.onecavo.com/wp-content/uploads/2015/11/MIT-InsideSales.com_Lead-Response-Management.pdf" rel="noopener" target="_blank">InsideSales.com and MIT (2007)</a>.</p>
 
-<section class="ind-section" data-depth="1000" data-zone="How it works">
-  <div class="ind-inner deep-in">
+<section class="ind-section">
+  <div class="ind-inner">
     <div class="ind-head">
-      <span class="depth-mark" aria-hidden="true">1,000 m</span>
       <p class="section-eyebrow">How It Works</p>
       <h2 class="section-title">Four Steps.<br>One Clear Plan.</h2>
     </div>
@@ -391,10 +378,9 @@
   </div>
 </section>
 
-<section class="ind-section alt" id="book" data-depth="2000" data-zone="Book a time">
+<section class="ind-section alt" id="book">
   <div class="ind-inner ind-book">
     <div class="ind-book-copy">
-      <span class="depth-mark" aria-hidden="true">2,000 m</span>
       <p class="section-eyebrow">Book A Time</p>
       <h2 class="section-title">Free 30-Minute<br>Consultation.</h2>
       <p>No pressure, no pitch. Tell us where the busywork piles up and we'll map the biggest opportunities, what an agent would do, and what it would cost.</p>
@@ -404,10 +390,9 @@
   </div>
 </section>
 
-<section class="ind-section" data-depth="3000" data-zone="Questions">
-  <div class="ind-inner deep-in">
+<section class="ind-section">
+  <div class="ind-inner">
     <div class="ind-head">
-      <span class="depth-mark" aria-hidden="true">3,000 m</span>
       <p class="section-eyebrow">Questions</p>
       <h2 class="section-title">Common<br>Questions.</h2>
     </div>
@@ -422,10 +407,9 @@
   </div>
 </section>
 
-<section class="cta-section" data-depth="4000" data-zone="Seabed">
+<section class="cta-section">
   <div class="cta-grid-bg"></div>
   <div class="cta-inner">
-    <span class="depth-mark" aria-hidden="true" style="justify-content:center">Seabed &middot; 4,000 m</span>
     <h2 class="cta-headline">LET'S BUILD<br>SOMETHING <span>SMARTR.</span></h2>
     <p class="cta-sub">30 minutes. No nonsense. Clear next step.</p>
     <a href="#book" class="btn-primary">Book a Free Consultation</a>
@@ -498,6 +482,5 @@ function startCal(){
 <script src="shared.js" defer></script>
 <script src="analytics.js" defer></script>
 <script src="hero.js" defer></script>
-<script src="deep.js" defer></script>
 </body>
 </html>
