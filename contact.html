@@ -9,10 +9,12 @@
   <meta name="description" content="Book a free 30-minute consultation with AI Smartr. No pitch. Find out which team an AI agent can help first, and what it would cost." />
   <link rel="icon" type="image/png" href="logo-192.png" />
   <link rel="apple-touch-icon" href="logo-192.png" />
-  <link rel="preload" as="font" type="font/woff2" href="fonts/barlow-condensed-800.woff2" crossorigin />
-  <link rel="preload" as="font" type="font/woff2" href="fonts/outfit-variable.woff2" crossorigin />
+  <link rel="preload" as="font" type="font/woff2" href="fonts/fraunces-latin-wght-normal.woff2" crossorigin />
+  <link rel="preload" as="font" type="font/woff2" href="fonts/instrument-sans-latin-wght-normal.woff2" crossorigin />
   <link rel="preload" as="font" type="font/woff2" href="fonts/dm-mono-500.woff2" crossorigin />
   <link rel="stylesheet" href="shared.css" />
+  <link rel="stylesheet" href="paper.css" />
+  <script>document.documentElement.classList.add('js')</script>
   <style>
     .contact-section{background:var(--black);padding:80px 48px;}
     .contact-inner{max-width:1200px;margin:0 auto;display:grid;grid-template-columns:1fr 1fr;gap:80px;align-items:start;}
@@ -224,7 +226,7 @@
 }
 </script>
 </head>
-<body>
+<body class="paper">
 <a class="skip-link" href="#main">Skip to content</a>
 
 <nav class="nav">
@@ -256,7 +258,7 @@
     <h1 class="page-title">WHICH TEAM NEEDS AN AGENT FIRST?</h1>
     <p class="page-sub">Real estate, finance, legal, or professional services: tell us where the busywork piles up and we'll show you where an agent fits.</p>
     </div>
-    <img class="ph-mascot" src="mascot-phone.webp" width="570" height="1000" alt="The AI Smartr mascot on a phone call" fetchpriority="high" decoding="async">
+    <img class="ph-mascot" src="squid-phone-sketch.webp" width="320" height="612" alt="The AI Smartr mascot on a phone call" fetchpriority="high" decoding="async">
   </div>
 </section>
 
@@ -266,7 +268,7 @@
   <div class="contact-inner">
     <div class="contact-left">
       <p class="section-eyebrow">Get In Touch</p>
-      <p style="font-size:16px;color:#ccc;line-height:1.7;margin-top:12px;">The fastest way to start is the free 30-minute consultation. No pressure, no sales pitch. Pick the department that's costing you the most time, and we'll map the biggest opportunities there, what an agent would do, and what it would cost.</p>
+      <p style="font-size:16px;color:var(--ink-2);line-height:1.7;margin-top:12px;">The fastest way to start is the free 30-minute consultation. No pressure, no sales pitch. Pick the department that's costing you the most time, and we'll map the biggest opportunities there, what an agent would do, and what it would cost.</p>
       <div class="contact-methods">
         <a href="#cal-booking" class="contact-method">
           <div class="contact-method-icon">CAL</div>
@@ -290,11 +292,11 @@
           </div>
         </a>
       </div>
-      <img class="contact-mascot" src="mascot-tap.webp" width="497" height="1000" alt="The AI Smartr mascot tapping his watch while he checks the time" loading="lazy">
+      <img class="contact-mascot" src="squid-tap-sketch.webp" width="320" height="552" alt="The AI Smartr mascot tapping his watch while he checks the time" loading="lazy">
     </div>
     <div>
       <p class="section-eyebrow">Book a Time</p>
-      <p style="font-size:16px;color:#ccc;line-height:1.7;margin-top:12px;margin-bottom:28px;">Book A Smartr Chat. 30 minutes, no pressure, no pitch.</p>
+      <p style="font-size:16px;color:var(--ink-2);line-height:1.7;margin-top:12px;margin-bottom:28px;">Book A Smartr Chat. 30 minutes, no pressure, no pitch.</p>
       <div id="cal-booking" style="min-height:600px;border:1px solid rgba(196,152,43,0.15);border-radius:2px;overflow:hidden;"></div>
     </div>
   </div>
@@ -303,7 +305,7 @@
 <section class="expect-section">
   <div class="expect-inner">
     <p class="section-eyebrow" style="font-family:'DM Mono',monospace;font-size:11px;font-weight:500;letter-spacing:0.2em;text-transform:uppercase;color:var(--gold);margin-bottom:12px;">What to Expect</p>
-    <h2 style="font-family:'Barlow Condensed',sans-serif;font-weight:800;font-size:clamp(36px,5vw,64px);line-height:0.92;text-transform:uppercase;color:#fff;">Your 30 Minutes.<br>Well Spent.</h2>
+    <h2 style="font-family:var(--serif);font-weight:500;font-size:clamp(36px,5vw,64px);line-height:0.92;text-transform:none;color:var(--ink);">Your 30 Minutes.<br>Well Spent.</h2>
     <div class="expect-grid">
       <div class="expect-card">
         <div class="expect-num">30</div>
@@ -332,7 +334,7 @@
 <section class="faq-section">
   <div class="faq-inner">
     <p style="font-family:'DM Mono',monospace;font-size:11px;font-weight:500;letter-spacing:0.2em;text-transform:uppercase;color:var(--gold);margin-bottom:12px;">Common Questions</p>
-    <h2 style="font-family:'Barlow Condensed',sans-serif;font-weight:800;font-size:clamp(36px,5vw,64px);line-height:0.92;text-transform:uppercase;color:#fff;">FAQ.</h2>
+    <h2 style="font-family:var(--serif);font-weight:500;font-size:clamp(36px,5vw,64px);line-height:0.92;text-transform:none;color:var(--ink);">FAQ.</h2>
     <div class="faq-list">
       <div class="faq-item">
         <div class="faq-q">Who do you build agents for?</div>
@@ -397,31 +399,11 @@ Cal("inline", {
 
 window.addEventListener("load",function(){ if (window.aiBindCal) window.aiBindCal(); });
 
-Cal("ui", {
-  theme: "dark",
-  hideEventTypeDetails: true,
-  layout: "month_view",
-  cssVarsPerTheme: {
-    dark: {
-      "cal-bg":               "#0A0A0A",
-      "cal-bg-muted":         "#0f0f0f",
-      "cal-bg-emphasis":      "#161616",
-      "cal-bg-subtle":        "#111111",
-      "cal-bg-inverted":      "#F5F0E8",
-      "cal-border":           "rgba(196,152,43,0.12)",
-      "cal-border-emphasis":  "rgba(196,152,43,0.35)",
-      "cal-border-subtle":    "rgba(196,152,43,0.07)",
-      "cal-border-booker":    "rgba(196,152,43,0.12)",
-      "cal-text":             "#F5F0E8",
-      "cal-text-emphasis":    "#FFFFFF",
-      "cal-text-subtle":      "rgba(245,240,232,0.45)",
-      "cal-text-inverted":    "#0A0A0A",
-      "cal-brand":            "#C4982B",
-      "cal-brand-emphasis":   "#d4a830",
-      "cal-brand-text":       "#0A0A0A"
-    }
-  }
-});
+Cal("ui", { theme: "light", hideEventTypeDetails: true, layout: "month_view", cssVarsPerTheme: { light: {
+    "cal-bg":"#F5EFE3","cal-bg-muted":"#EDE5D4","cal-bg-emphasis":"#E3D9C6","cal-bg-subtle":"#EDE5D4","cal-bg-inverted":"#1F1A14",
+    "cal-border":"#E3D9C6","cal-border-emphasis":"#B8862B","cal-border-subtle":"#E3D9C6","cal-border-booker":"#E3D9C6",
+    "cal-text":"#1F1A14","cal-text-emphasis":"#1F1A14","cal-text-subtle":"#4A4237","cal-text-inverted":"#F5EFE3",
+    "cal-brand":"#B8862B","cal-brand-emphasis":"#8C6418","cal-brand-text":"#1F1A14" } } });
 </script>
 
 <script src="shared.js" defer></script>
