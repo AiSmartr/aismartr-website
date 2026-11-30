@@ -1,0 +1,93 @@
+/* The Deep: home page descent. Scroll from the burgundy surface to the seabed.
+   --d (0 to 1) is overall scroll depth, set by deep.js. Decorative layers are fixed and aria-hidden. */
+body.deep{--d:0;--abyss:#06070b;--glow:#FFD36B;background:var(--abyss);}
+
+/* water: base abyss, a burgundy surface that fades out, a faint gold glow that grows with depth */
+.deep-water{position:fixed;inset:0;z-index:-2;pointer-events:none;background:var(--abyss);}
+.deep-water i{position:absolute;inset:0;}
+.dw-surface{background:linear-gradient(180deg,#7a0f20 0%,#4a0915 45%,#1a0408 100%);opacity:calc(1 - var(--d) * 2.4);}
+.dw-mid{background:radial-gradient(120% 70% at 50% 0%,#24060c 0%,rgba(10,8,14,0) 70%);opacity:calc(var(--d) * 2);}
+.dw-glow{background:radial-gradient(70% 45% at 50% 100%,rgba(196,152,43,.22) 0%,rgba(196,152,43,0) 70%);opacity:calc(var(--d) * var(--d));}
+.dw-rays{position:fixed;inset:-10% -20% auto;height:90vh;z-index:-1;pointer-events:none;
+  background:repeating-linear-gradient(100deg,rgba(255,240,200,0) 0 60px,rgba(255,240,200,.07) 60px 90px,rgba(255,240,200,0) 90px 170px);
+  -webkit-mask-image:linear-gradient(180deg,#000 0%,transparent 85%);mask-image:linear-gradient(180deg,#000 0%,transparent 85%);
+  opacity:calc(.9 - var(--d) * 3.2);transform-origin:50% 0;animation:sway 14s ease-in-out infinite alternate;}
+@keyframes sway{from{transform:rotate(-2.5deg) translateX(-2%)}to{transform:rotate(2.5deg) translateX(2%)}}
+#deep-snow{position:fixed;inset:0;z-index:-1;pointer-events:none;width:100%;height:100%;}
+
+/* companion squid: sinks and glows brighter with depth */
+.deep-companion{position:fixed;right:4vw;top:18vh;width:min(22vw,300px);aspect-ratio:1/1.6;z-index:-1;pointer-events:none;
+  background:url(squid-gold.webp) center/contain no-repeat;
+  opacity:calc(var(--d) * .32);
+  transform:translateY(calc(var(--d) * 38vh));
+  filter:drop-shadow(0 0 calc(var(--d) * 40px) rgba(255,211,107,.45));}
+.deep-companion span{display:block;width:100%;height:100%;animation:bob 6s ease-in-out infinite;}
+
+/* tentacle: drawn down the left gutter as you scroll */
+.deep-tentacle{position:absolute;left:0;top:0;width:90px;z-index:0;pointer-events:none;overflow:visible;}
+.deep-tentacle path{fill:none;stroke:url(#tg);stroke-width:3;stroke-linecap:round;}
+.deep-tentacle circle{fill:none;stroke:rgba(255,211,107,.55);stroke-width:1.5;opacity:0;transition:opacity .6s;}
+.deep-tentacle circle.lit{opacity:1;}
+
+/* depth gauge */
+.deep-gauge{position:fixed;right:22px;top:50%;transform:translateY(-50%);z-index:50;pointer-events:none;display:flex;flex-direction:column;align-items:flex-end;gap:10px;
+  font-family:'DM Mono',monospace;color:rgba(255,247,230,.75);}
+.deep-gauge .g-num{font-size:12px;letter-spacing:.14em;color:var(--glow);font-variant-numeric:tabular-nums;}
+.deep-gauge .g-zone{font-size:10px;letter-spacing:.18em;text-transform:uppercase;writing-mode:vertical-rl;transform:rotate(180deg);opacity:.7;}
+.deep-gauge .g-bar{width:2px;height:120px;background:rgba(255,247,230,.15);position:relative;}
+.deep-gauge .g-bar b{position:absolute;left:-3px;width:8px;height:8px;border-radius:50%;background:var(--glow);box-shadow:0 0 12px var(--glow);top:calc(var(--d) * 112px);}
+
+/* sections become open water */
+body.deep main{position:relative;}
+body.deep .ind-section,body.deep .ind-section.alt,body.deep .services,body.deep .cta-section{background:transparent;}
+body.deep .services::after,body.deep .services::before,body.deep .cta-section::after{display:none;}
+body.deep .stripe{display:none;}
+body.deep .ind-section,body.deep .services{padding-top:150px;padding-bottom:110px;position:relative;z-index:1;}
+.depth-mark{display:flex;align-items:center;gap:14px;margin-bottom:18px;font-family:'DM Mono',monospace;font-size:12px;letter-spacing:.2em;text-transform:uppercase;color:rgba(255,211,107,.85);}
+.depth-mark::after{content:'';flex:0 0 72px;height:1px;background:linear-gradient(90deg,rgba(255,211,107,.6),transparent);}
+
+/* glass in the dark, glow on touch */
+body.deep .ind-card,body.deep .ind-step{background:rgba(9,9,14,.62);border:1px solid rgba(196,152,43,.16);transition:border-color .3s,box-shadow .3s,transform .3s;}
+body.deep a.ind-card:hover,body.deep .ind-step:hover{border-color:rgba(255,211,107,.55);box-shadow:0 0 0 1px rgba(255,211,107,.15),0 0 38px rgba(255,211,107,.16);transform:translateY(-4px);}
+body.deep .ind-card.featured{border-color:rgba(255,211,107,.5);box-shadow:0 0 44px rgba(255,211,107,.14);}
+body.deep .service-row{border-color:rgba(196,152,43,.14);}
+body.deep .service-row:hover{background:linear-gradient(90deg,rgba(255,211,107,.08),transparent 70%);}
+body.deep .ind-faq .faq-item{border-color:rgba(196,152,43,.16);}
+body.deep #cal-booking-home{background:rgba(6,7,11,.85);}
+
+/* benchmark strip reads as a sonar line instead of a gold band */
+body.deep .bench{background:rgba(6,7,11,.7);border-top:1px solid rgba(196,152,43,.25);border-bottom:1px solid rgba(196,152,43,.25);color:#fff7e6;}
+body.deep .bench-num{color:var(--glow);}
+body.deep .bench-item::after{background:rgba(255,211,107,.5);}
+body.deep .bench-note{color:rgba(255,247,230,.55);}
+
+/* hero embers become bubbles; a waterline sits under the hero */
+body.deep .ember{background:transparent;border:1px solid rgba(255,247,230,.55);box-shadow:inset 0 0 4px rgba(255,247,230,.25);}
+body.deep .vh{background:transparent;}
+.deep-waterline{position:absolute;left:0;right:0;bottom:52px;height:40px;z-index:3;pointer-events:none;opacity:.5;
+  background:radial-gradient(40px 10px at 20px 0,transparent 98%,rgba(255,247,230,.18) 100%) 0 0/40px 20px repeat-x;animation:drift 9s linear infinite;}
+@keyframes drift{to{background-position:-40px 0}}
+
+/* seabed */
+body.deep .cta-section{padding:180px 24px 160px;}
+body.deep .cta-section::before{content:'';position:absolute;left:-10%;right:-10%;bottom:-40px;height:220px;
+  background:radial-gradient(60% 100% at 50% 100%,rgba(255,211,107,.22),rgba(255,211,107,0) 70%);pointer-events:none;}
+body.deep .cta-grid-bg{opacity:.03;}
+body.deep .cta-headline span{text-shadow:0 0 34px rgba(255,211,107,.45);}
+
+/* arrival: sections settle in as you reach them */
+.deep-in{opacity:0;transform:translateY(40px);transition:opacity .9s ease-out,transform .9s cubic-bezier(.2,.7,.2,1);}
+.deep-in.here{opacity:1;transform:none;}
+
+@media(max-width:1100px){.deep-gauge,.deep-tentacle{display:none;}}
+@media(max-width:768px){
+  body.deep .ind-section,body.deep .services{padding-top:100px;padding-bottom:70px;}
+  .deep-companion{width:44vw;right:-8vw;}
+  .deep-mobile-depth{display:block;}
+}
+.deep-mobile-depth{display:none;position:fixed;right:12px;bottom:12px;z-index:60;padding:6px 10px;border:1px solid rgba(255,211,107,.35);background:rgba(6,7,11,.8);
+  font-family:'DM Mono',monospace;font-size:11px;letter-spacing:.14em;color:var(--glow);font-variant-numeric:tabular-nums;pointer-events:none;}
+@media(prefers-reduced-motion:reduce){
+  .dw-rays,.deep-companion span,.deep-waterline{animation:none;}
+  .deep-in{opacity:1;transform:none;transition:none;}
+}
