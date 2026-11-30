@@ -168,8 +168,9 @@ body.paper .reveal{transform:translateY(14px);}
 /* ---------- responsive ---------- */
 @media(max-width:1180px){
   .pp-hero-inner{grid-template-columns:minmax(0,1fr) minmax(0,1fr);}
-  .pp-squid{position:absolute;right:28px;top:96px;width:92px;margin:0;}
+  .pp-squid{position:absolute;right:28px;top:96px;width:92px;margin:0;display:none;}
 }
+@media(max-width:900px){.pp-squid{display:block;}}
 @media(max-width:1000px){
   body.paper .ind-steps{grid-template-columns:repeat(2,minmax(0,1fr));row-gap:40px;}
   body.paper .ind-step:nth-child(3){border-left:0;padding-left:0;}
