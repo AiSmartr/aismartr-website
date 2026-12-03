@@ -396,18 +396,6 @@
   </div>
 </section>
 
-<section class="ind-section alt" id="book">
-  <div class="ind-inner ind-book">
-    <div class="ind-book-copy">
-      <p class="section-eyebrow">Book A Time</p>
-      <h2 class="section-title">Free 30-Minute<br>Consultation.</h2>
-      <p>No pressure, no pitch. Tell us where the busywork piles up and we'll map the biggest opportunities, what an agent would do, and what it would cost.</p>
-      <img class="ind-book-mascot" src="squid-phone-sketch.webp" width="320" height="612" alt="The AI Smartr mascot on a phone call" loading="lazy" decoding="async">
-    </div>
-    <div id="cal-booking-home" style="min-height:600px;border:1px solid rgba(196,152,43,0.15);border-radius:2px;overflow:hidden;"></div>
-  </div>
-</section>
-
 <section class="cta-section">
   <div class="cta-grid-bg"></div>
   <div class="cta-inner">
@@ -480,29 +468,6 @@
   </div>
 </footer>
 
-<script type="text/javascript">
-(function(C,A,L){let p=function(a,ar){a.q.push(ar)};let d=C.document;C.Cal=C.Cal||function(){let cal=C.Cal;let ar=arguments;if(!cal.loaded){cal.ns={};cal.q=cal.q||[];d.head.appendChild(d.createElement("script")).src=A;cal.loaded=true}if(ar[0]===L){const api=function(){p(api,arguments)};const namespace=ar[1];api.q=api.q||[];typeof namespace==="string"?(cal.ns[namespace]=api)&&p(api,ar):p(cal,ar);return}p(cal,ar)};})(window,"https://app.cal.com/embed/embed.js","init");
-function startCal(){
-  if (window.__calStarted) return; window.__calStarted = true;
-  Cal("init", { origin: "https://cal.com" });
-  Cal("inline", { elementOrSelector: "#cal-booking-home", calLink: "derek-moore-4gqft7/30min", layout: "month_view" });
-  Cal("ui", { theme: "light", hideEventTypeDetails: true, layout: "month_view", cssVarsPerTheme: { light: {
-    "cal-bg":"#F5EFE3","cal-bg-muted":"#EDE5D4","cal-bg-emphasis":"#E3D9C6","cal-bg-subtle":"#EDE5D4","cal-bg-inverted":"#1F1A14",
-    "cal-border":"#E3D9C6","cal-border-emphasis":"#B8862B","cal-border-subtle":"#E3D9C6","cal-border-booker":"#E3D9C6",
-    "cal-text":"#1F1A14","cal-text-emphasis":"#1F1A14","cal-text-subtle":"#4A4237","cal-text-inverted":"#F5EFE3",
-    "cal-brand":"#B8862B","cal-brand-emphasis":"#8C6418","cal-brand-text":"#1F1A14" } } });
-  if (window.aiBindCal) window.aiBindCal();
-}
-(function(){
-  var el = document.getElementById('cal-booking-home');
-  if (!el) return;
-  if ('IntersectionObserver' in window) {
-    var io = new IntersectionObserver(function(es){ if (es[0].isIntersecting) { io.disconnect(); startCal(); } }, { rootMargin: '600px 0px' });
-    io.observe(el);
-  } else { startCal(); }
-  document.addEventListener('click', function(e){ var a = e.target.closest && e.target.closest('a[href="#book"]'); if (a) startCal(); });
-})();
-</script>
 <script src="shared.js" defer></script>
 <script src="analytics.js" defer></script>
 <script src="paper.js" defer></script>
