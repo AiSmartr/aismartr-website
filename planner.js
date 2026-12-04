@@ -6,6 +6,7 @@
   var track = function (n, p) { if (window.aiTrack) window.aiTrack(n, p); };
   var CAL_LINK = 'derek-moore-4gqft7/30min';
   var page = location.pathname.split('/').pop() || 'index.html';
+  var SHEET_URL = (window.AI_AGENT_URL || 'https://agent.aismartr.com/chat').replace(/\/chat$/, '/worksheet');
 
   var SERVICES = [
     { label: 'Workflow Automation', desc: 'We map your process, find the waste, and build pipelines that handle the repetitive work.' },
@@ -71,6 +72,7 @@
     dlg.innerHTML = '<div class="pl-sheet"><header class="pl-head"><span class="pl-title" id="pl-title">Your first-agent worksheet</span><span class="pl-count" aria-live="polite"></span>' +
       '<button type="button" class="pl-close" aria-label="Close the worksheet">Close</button><span class="pl-progress" aria-hidden="true"><i></i></span></header>' +
       '<div class="pl-main"><aside class="pl-side" aria-label="Your answers so far"><p class="pl-side-h">Notes for the call</p><ul class="pl-notes"></ul>' +
+      '<button type="button" class="pl-side-mail">Email me this as a PDF</button>' +
       '<img class="pl-squid" src="squid-phone-sketch.webp" width="320" height="612" alt="" loading="lazy" decoding="async"></aside><div class="pl-body"></div></div>' +
       '<footer class="pl-foot"><button type="button" class="pl-back">Back</button><button type="button" class="pl-next pp-btn">Next</button></footer></div>';
     document.body.appendChild(dlg);
@@ -101,7 +103,13 @@
     back.hidden = i === 0;
     var h = '<div class="pl-step ' + (dir < 0 ? 'from-left' : '') + '"><h2 class="pl-q" tabindex="-1">' + s.q + '</h2>' + (s.hint ? '<p class="pl-hint">' + s.hint + '</p>' : '');
     if (s.type === 'book') {
-      h += '<p class="pl-hint">Pick a time that works. Your answers are already in the booking notes, so the call starts where you left off.</p><div id="cal-plan" class="pl-cal"></div>';
+      h += '<form class="pl-mail" novalidate><p class="pl-mail-h">Not ready to book? Get this worksheet as a PDF.</p>' +
+        '<div class="pl-mail-row"><input type="text" name="name" maxlength="80" autocomplete="given-name" placeholder="First name (optional)" aria-label="First name (optional)">' +
+        '<input type="email" name="email" maxlength="200" autocomplete="email" required placeholder="Work email" aria-label="Work email">' +
+        '<button type="submit" class="pp-btn">Email me the PDF</button></div>' +
+        '<label class="pl-optin"><input type="checkbox" name="optin"> Send me occasional notes on AI for firms like mine.</label>' +
+        '<p class="pl-mail-msg" aria-live="polite"></p></form>' +
+        '<p class="pl-hint">Or pick a time that works. Your answers are already in the booking notes, so the call starts where you left off.</p><div id="cal-plan" class="pl-cal"></div>';
       next.hidden = true;
     } else {
       var opts = s.opts(A);
@@ -146,6 +154,27 @@
   });
   body.addEventListener('input', function (e) { if (e.target.matches('.pl-other input')) { A.other = e.target.value.trim(); next.disabled = !(A.pains || []).length && !A.other; } });
   body.addEventListener('keydown', function (e) { if (e.key === 'Enter' && e.target.matches('.pl-other input') && !next.disabled) advance(); });
+  body.addEventListener('submit', function (e) {
+    var f = e.target.closest('.pl-mail'); if (!f) return;
+    e.preventDefault();
+    var msg = f.querySelector('.pl-mail-msg'), btn = f.querySelector('button'), em = f.elements.email.value.trim();
+    if (!/^[^\s@]+@[^\s@]+\.[a-z]{2,}$/i.test(em)) { msg.textContent = 'That email looks off. Mind checking it?'; f.elements.email.focus(); return; }
+    btn.disabled = true; msg.textContent = 'Sending...';
+    fetch(SHEET_URL, { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify({ email: em, name: f.elements.name.value.trim(), optin: f.elements.optin.checked, answers: A, page: page }) })
+      .then(function (r) {
+        if (r.ok) {
+          f.innerHTML = '<p class="pl-mail-h">Sent. Your worksheet is on its way to ' + esc(em) + '.</p><p class="pl-mail-msg">Check your inbox (and spam, just in case). You can still book a time below.</p>';
+          track('generate_lead', { method: 'worksheet', page: page, service: A.service || '' });
+        } else { btn.disabled = false; msg.textContent = r.status === 429 ? "We've hit today's limit for PDFs. Book a time below and we'll bring it to the call." : "That didn't send. Try again, or book a time below."; }
+      })
+      .catch(function () { btn.disabled = false; msg.textContent = "That didn't send. Try again, or book a time below."; });
+  });
+  var sideMail = dlg.querySelector('.pl-side-mail');
+  if (sideMail) sideMail.addEventListener('click', function () {
+    go(STEPS.length - 1);
+    var em = body.querySelector('.pl-mail input[name=email]'); if (em) em.focus();
+    track('worksheet_pdf_click', { page: page });
+  });
   notes.addEventListener('click', function (e) { var b = e.target.closest('[data-go]'); if (b) { dirty = true; go(+b.dataset.go, -1); } });
   back.addEventListener('click', function () { dirty = true; go(i - 1, -1); });
   next.addEventListener('click', advance);
@@ -212,7 +241,7 @@
   /* booking links on every page open the worksheet (the contact page keeps its own calendar; footer links stay plain) */
   document.addEventListener('click', function (e) {
     var a = e.target.closest && e.target.closest('a[href]');
-    if (!a || e.metaKey || e.ctrlKey || e.shiftKey) return;
+    if (!a || a.hasAttribute('data-demo') || e.metaKey || e.ctrlKey || e.shiftKey) return;
     var href = a.getAttribute('href');
     var isBook = href === '#book' || (page !== 'contact.html' && /^contact\.html(#.*)?$/.test(href) && !a.closest('.footer'));
     if (!isBook) return;

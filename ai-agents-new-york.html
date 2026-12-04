@@ -14,7 +14,7 @@
   <link rel="preload" as="font" type="font/woff2" href="fonts/dm-mono-500.woff2" crossorigin />
   <link rel="stylesheet" href="shared.css" />
   <link rel="stylesheet" href="industry.css" />
-  <link rel="stylesheet" href="paper.css" />
+  <link rel="stylesheet" href="paper.css?v=20261204" />
   <script>document.documentElement.classList.add('js')</script>
   <!-- Open Graph -->
   <meta property="og:type" content="website" />
@@ -138,10 +138,29 @@
         "@type": "Place",
         "name": "New York, NY"
       },
-      "areaServed": {
-        "@type": "Country",
-        "name": "United States"
-      },
+      "areaServed": [
+        {"@type": "Country", "name": "United States"},
+        {"@type": "City", "name": "New York, NY"},
+        {"@type": "City", "name": "Los Angeles, CA"},
+        {"@type": "City", "name": "Chicago, IL"},
+        {"@type": "City", "name": "Dallas, TX"},
+        {"@type": "City", "name": "Houston, TX"},
+        {"@type": "City", "name": "Miami, FL"},
+        {"@type": "City", "name": "Boston, MA"},
+        {"@type": "City", "name": "San Francisco, CA"},
+        {"@type": "City", "name": "Atlanta, GA"},
+        {"@type": "City", "name": "Washington, DC"},
+        {"@type": "City", "name": "São Paulo, Brazil"},
+        {"@type": "City", "name": "Mexico City, Mexico"},
+        {"@type": "City", "name": "Bogotá, Colombia"},
+        {"@type": "City", "name": "Santiago, Chile"},
+        {"@type": "City", "name": "Buenos Aires, Argentina"},
+        {"@type": "City", "name": "Lima, Peru"},
+        {"@type": "City", "name": "Monterrey, Mexico"},
+        {"@type": "City", "name": "Guadalajara, Mexico"},
+        {"@type": "City", "name": "Panama City, Panama"},
+        {"@type": "City", "name": "San José, Costa Rica"}
+      ],
       "knowsAbout": [
         "AI agents",
         "workflow automation",
@@ -200,6 +219,7 @@
       <p class="page-eyebrow">New York</p>
       <h1 class="page-title">AI AGENTS FOR<br>NEW YORK FIRMS.</h1>
       <p class="page-sub">We started AI Smartr in New York City, around firms that never really close. We build AI agents for New York real estate, finance, legal, and professional services teams.</p>
+      <p class="ph-where">Based in New York. We work with firms across the US and abroad.</p>
       <div class="ind-cta-row">
         <a href="contact.html#cal-booking" class="btn-primary">Book a Free Consultation</a>
         <a href="#how-we-start" class="btn-ghost">How We Start</a>
@@ -315,7 +335,7 @@
 
 <script src="shared.js" defer></script>
 <script src="analytics.js" defer></script>
-<script src="planner.js" defer></script>
-<script src="agent.js" defer></script>
+<script src="planner.js?v=20261204" defer></script>
+<script src="agent.js?v=20261204" defer></script>
 </body>
 </html>

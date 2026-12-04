@@ -4,6 +4,22 @@
 
 
 ---
+URL: https://aismartr.com/
+
+## Build Smartr.
+AI agents for real estate, finance, legal, and professional services firms.
+
+### The 48-hour demo
+Send us 5 documents. See your AI agent in 48 hours.
+- A working demo (a proof of concept) built on your own documents, so you see the agent do your real work before you commit to anything.
+- We sign an NDA first if you want one.
+- Redacted or sample documents are fine.
+- It starts with a short call with Derek to pick the workflow and the 5 documents. The 48 hours start once we have the documents.
+
+### Where we work
+Based in New York. We work with firms across the US and abroad.
+
+---
 URL: https://aismartr.com/ai-agents-for-real-estate.html
 
 Real Estate
@@ -482,6 +498,7 @@ New York
 
 ## AI AGENTS FOR NEW YORK FIRMS.
  We started AI Smartr in New York City, around firms that never really close. We build AI agents for New York real estate, finance, legal, and professional services teams.
+ Based in New York. We work with firms across the US and abroad.
 
  Book a Free Consultation
  How We Start

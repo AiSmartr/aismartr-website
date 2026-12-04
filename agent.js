@@ -175,6 +175,16 @@
   input.addEventListener('keydown', function (e) { if (e.key === 'Enter' && !e.shiftKey) { e.preventDefault(); form.requestSubmit ? form.requestSubmit() : form.dispatchEvent(new Event('submit')); } });
   input.addEventListener('input', function () { input.style.height = ''; input.style.height = Math.min(input.scrollHeight, 120) + 'px'; });
 
+  /* "Start My 48-Hour Demo" buttons start the demo request in the chat (without the chat, the link goes to the contact page) */
+  document.addEventListener('click', function (e) {
+    var a = e.target.closest && e.target.closest('[data-demo]');
+    if (!a || e.metaKey || e.ctrlKey || e.shiftKey) return;
+    e.preventDefault();
+    track('demo_click', { page: page });
+    open('demo');
+    if (!busy) send("I'd like the 48-hour demo.");
+  });
+
   /* the hero squid on the home page is the agent too */
   var hero = document.querySelector('.pp-squid');
   if (hero) {

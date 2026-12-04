@@ -14,7 +14,7 @@
   <link rel="preload" as="font" type="font/woff2" href="fonts/dm-mono-500.woff2" crossorigin />
   <link rel="stylesheet" href="shared.css" />
   <link rel="stylesheet" href="industry.css" />
-  <link rel="stylesheet" href="paper.css" />
+  <link rel="stylesheet" href="paper.css?v=20261204" />
   <script>document.documentElement.classList.add('js')</script>
   <!-- Open Graph -->
   <meta property="og:type" content="website" />
@@ -55,10 +55,29 @@
         "@type": "Place",
         "name": "New York, NY"
       },
-      "areaServed": {
-        "@type": "Country",
-        "name": "United States"
-      },
+      "areaServed": [
+        {"@type": "Country", "name": "United States"},
+        {"@type": "City", "name": "New York, NY"},
+        {"@type": "City", "name": "Los Angeles, CA"},
+        {"@type": "City", "name": "Chicago, IL"},
+        {"@type": "City", "name": "Dallas, TX"},
+        {"@type": "City", "name": "Houston, TX"},
+        {"@type": "City", "name": "Miami, FL"},
+        {"@type": "City", "name": "Boston, MA"},
+        {"@type": "City", "name": "San Francisco, CA"},
+        {"@type": "City", "name": "Atlanta, GA"},
+        {"@type": "City", "name": "Washington, DC"},
+        {"@type": "City", "name": "São Paulo, Brazil"},
+        {"@type": "City", "name": "Mexico City, Mexico"},
+        {"@type": "City", "name": "Bogotá, Colombia"},
+        {"@type": "City", "name": "Santiago, Chile"},
+        {"@type": "City", "name": "Buenos Aires, Argentina"},
+        {"@type": "City", "name": "Lima, Peru"},
+        {"@type": "City", "name": "Monterrey, Mexico"},
+        {"@type": "City", "name": "Guadalajara, Mexico"},
+        {"@type": "City", "name": "Panama City, Panama"},
+        {"@type": "City", "name": "San José, Costa Rica"}
+      ],
       "knowsAbout": [
         "AI agents",
         "workflow automation",
@@ -181,14 +200,14 @@
   <div class="pp-hero-inner">
     <img class="pp-squid" src="squid-sketch.webp" width="320" height="630" alt="The AI Smartr gold squid mascot in a cream suit" decoding="async">
     <div class="pp-copy">
-      <span class="pp-tag ox" aria-hidden="true">Today</span>
-      <h1>Build<span>Smartr.</span></h1>
       <p class="pp-rot">AI agents for <span class="words" id="words"><b class="on">real estate</b><b>finance</b><b>legal</b><b>professional services</b></span></p>
-      <p class="pp-sub">We build agents for real estate, finance, legal, and professional services firms. They handle the grind, and your people make the calls that matter.</p>
+      <h1>Build<span>Smartr.</span></h1>
+      <p class="pp-offer">Send us 5 documents.<br>See your AI agent in 48 hours.</p>
       <div class="pp-ctas">
-        <a href="#book" class="pp-btn">Book a Free Consultation</a>
-        <a href="#how" class="pp-link">See how it works</a>
+        <a href="contact.html" class="pp-btn" data-demo>Start My 48-Hour Demo</a>
+        <a href="#book" class="pp-link">or book a call</a>
       </div>
+      <ul class="pp-checks"><li>Working demo</li><li>NDA</li><li>Sample docs are fine</li></ul>
     </div>
     <div class="pp-art">
       <div class="pp-art-labels" aria-hidden="true"><span class="pp-tag">How it runs today</span><span class="pp-tag gd">With an agent</span></div>
@@ -242,6 +261,7 @@
     <div class="ind-head">
       <p class="section-eyebrow">How It Works</p>
       <h2 class="section-title">Four Steps.<br>One Clear Plan.</h2>
+      <p class="ind-lead">We build agents for real estate, finance, legal, and professional services firms. They handle the grind, and your people make the calls that matter.</p>
     </div>
     <div class="ind-steps">
       <div class="ind-step"><span class="pp-tag" aria-hidden="true">Step 01 &middot; Discovery</span><div class="n">1</div><svg class="dw" viewBox="0 0 240 150" aria-hidden="true" focusable="false">
@@ -314,6 +334,19 @@
     <ul class="services-list">
       <li class="service-row">
         <span class="service-num">01</span>
+        <svg class="dw sv-dw" viewBox="0 0 240 150" aria-hidden="true" focusable="false">
+  <rect class="pc f" pathLength="1" x="14" y="46" width="56" height="70" transform="rotate(-9 42 81)"/>
+  <rect class="pc f" pathLength="1" x="20" y="40" width="56" height="70" transform="rotate(6 48 75)"/>
+  <rect class="pc f" pathLength="1" x="16" y="38" width="56" height="70" transform="rotate(-2 44 73)"/>
+  <path class="pc" pathLength="1" d="M26 54h34M26 64h28M26 74h32M26 84h22"/>
+  <path class="ik" pathLength="1" d="M86 76h26"/>
+  <path class="ik" pathLength="1" d="M112 76c12 0 12-38 26-38h70M112 76h96M112 76c12 0 12 38 26 38h70"/>
+  <rect class="ik f" pathLength="1" x="150" y="30" width="24" height="16"/>
+  <rect class="ik f" pathLength="1" x="150" y="68" width="24" height="16"/>
+  <rect class="ik f" pathLength="1" x="150" y="106" width="24" height="16"/>
+  <path class="ik" pathLength="1" d="M212 33l4 4 8-9M212 71l4 4 8-9M212 109l4 4 8-9"/>
+  <text class="hand" x="20" y="134">by hand</text>
+</svg>
         <div>
           <h3 class="service-name">Workflow Automation</h3>
           <div class="service-desc">We map your process, find the waste, and build pipelines that handle the repetitive work.</div>
@@ -322,6 +355,22 @@
       </li>
       <li class="service-row">
         <span class="service-num">02</span>
+        <svg class="dw sv-dw" viewBox="0 0 240 150" aria-hidden="true" focusable="false">
+  <rect class="pc f" pathLength="1" x="12" y="40" width="54" height="34" transform="rotate(-6 39 57)"/>
+  <rect class="pc f" pathLength="1" x="18" y="62" width="54" height="34" transform="rotate(4 45 79)"/>
+  <rect class="pc f" pathLength="1" x="14" y="84" width="54" height="34" transform="rotate(-3 41 101)"/>
+  <path class="pc" pathLength="1" d="M18 86l23 16 25-16"/>
+  <path class="ik" pathLength="1" d="M80 78h22"/>
+  <circle class="ik" pathLength="1" cx="122" cy="78" r="20"/>
+  <path class="ik" pathLength="1" d="M114 74v1M130 74v1M114 85c5 4 11 4 16 0"/>
+  <path class="ik" pathLength="1" d="M142 78c14 0 14-40 30-40M142 78h30M142 78c14 0 14 40 30 40"/>
+  <rect class="ik f" pathLength="1" x="174" y="28" width="54" height="20"/>
+  <rect class="ik f" pathLength="1" x="174" y="68" width="54" height="20"/>
+  <rect class="ik ox f" pathLength="1" x="174" y="108" width="54" height="20"/>
+  <text class="tk" x="182" y="42">REPLY</text>
+  <text class="tk" x="182" y="82">BOOK</text>
+  <text x="182" y="122">YOU OK</text>
+</svg>
         <div>
           <h3 class="service-name">AI Agents</h3>
           <div class="service-desc">Agents for support, sales and marketing, finance and back office, and IT operations. Built for real estate, finance, legal, and professional services firms.</div>
@@ -330,6 +379,19 @@
       </li>
       <li class="service-row">
         <span class="service-num">03</span>
+        <svg class="dw sv-dw" viewBox="0 0 240 150" aria-hidden="true" focusable="false">
+  <rect class="pc f" pathLength="1" x="14" y="16" width="50" height="26" transform="rotate(-4 39 29)"/>
+  <rect class="pc f" pathLength="1" x="14" y="62" width="50" height="26" transform="rotate(3 39 75)"/>
+  <rect class="pc f" pathLength="1" x="14" y="108" width="50" height="26" transform="rotate(-2 39 121)"/>
+  <rect class="pc f" pathLength="1" x="176" y="16" width="50" height="26" transform="rotate(3 201 29)"/>
+  <rect class="pc f" pathLength="1" x="176" y="62" width="50" height="26" transform="rotate(-3 201 75)"/>
+  <rect class="pc f" pathLength="1" x="176" y="108" width="50" height="26" transform="rotate(2 201 121)"/>
+  <text x="25" y="33">CRM</text><text x="22" y="79">EMAIL</text><text x="24" y="125">DOCS</text>
+  <text x="187" y="33">CHAT</text><text x="186" y="79">BILLS</text><text x="185" y="125">TASKS</text>
+  <path class="ik" pathLength="1" d="M66 29c22 0 24 34 38 40M66 75h36M66 121c22 0 24-34 38-40M174 29c-22 0-24 34-38 40M174 75h-36M174 121c-22 0-24-34-38-40"/>
+  <rect class="ik f" pathLength="1" x="102" y="58" width="36" height="34"/>
+  <text class="tk" x="111" y="79">AI</text>
+</svg>
         <div>
           <h3 class="service-name">Integrations</h3>
           <div class="service-desc">HubSpot, Salesforce, Gmail, Slack, Notion, Monday. We connect AI to what you're already using.</div>
@@ -338,6 +400,18 @@
       </li>
       <li class="service-row">
         <span class="service-num">04</span>
+        <svg class="dw sv-dw" viewBox="0 0 240 150" aria-hidden="true" focusable="false">
+  <rect class="pc f" pathLength="1" x="12" y="30" width="80" height="92" transform="rotate(-3 52 76)"/>
+  <path class="pc" pathLength="1" d="M14 50h78M15 68h78M16 86h78M17 104h78M38 30l3 92M64 29l3 92"/>
+  <text class="hand" x="18" y="140">the spreadsheet</text>
+  <path class="ik" pathLength="1" d="M102 76h20"/>
+  <rect class="ik f" pathLength="1" x="128" y="22" width="102" height="104" rx="2"/>
+  <path class="ik" pathLength="1" d="M128 38h102M136 30h1M142 30h1M148 30h1"/>
+  <path class="ik" pathLength="1" d="M140 110V88M154 110V74M168 110V82M182 110V62"/>
+  <path class="ik" pathLength="1" d="M136 112h52"/>
+  <rect class="ik ox f" pathLength="1" x="196" y="50" width="26" height="18"/>
+  <path class="ik" pathLength="1" d="M196 80h26M196 90h20M196 100h24"/>
+</svg>
         <div>
           <h3 class="service-name">AI Apps</h3>
           <div class="service-desc">Internal dashboards, client portals, document generators, reporting tools. We build it.</div>
@@ -346,6 +420,17 @@
       </li>
       <li class="service-row">
         <span class="service-num">05</span>
+        <svg class="dw sv-dw" viewBox="0 0 240 150" aria-hidden="true" focusable="false">
+  <path class="pc f" pathLength="1" d="M14 30h86v58H52l-16 16V88H14z"/>
+  <path class="pc" pathLength="1" d="M24 46c8-5 14 5 22 0s14 5 22 0 12 4 22 0M24 60c8-5 14 5 22 0s14 5 22 0M24 74c8-5 14 5 22 0"/>
+  <text class="hand" x="18" y="128">generic</text>
+  <path class="ik" pathLength="1" d="M108 66h20"/>
+  <path class="ik f" pathLength="1" d="M134 30h94v64h-20v16l-16-16h-58z"/>
+  <path class="ik" pathLength="1" d="M146 48h58M146 60h68M146 72h44"/>
+  <circle class="ik ox" pathLength="1" cx="212" cy="76" r="10"/>
+  <path class="ik ox" pathLength="1" d="M207 76l4 4 7-8"/>
+  <text class="tk" x="146" y="128">YOUR VOICE</text>
+</svg>
         <div>
           <h3 class="service-name">Fine-Tuned Models</h3>
           <div class="service-desc">Generic AI gives generic results. We train models on your data so the output sounds like your business.</div>
@@ -418,7 +503,7 @@
       <aside class="pl-side" aria-label="Your answers so far">
         <p class="pl-side-h">Notes for the call</p>
         <ul class="pl-notes"></ul>
-        <img class="pl-squid" src="squid-phone-sketch.webp" width="320" height="612" alt="" loading="lazy" decoding="async">
+        <button type="button" class="pl-side-mail">Email me this as a PDF</button><img class="pl-squid" src="squid-phone-sketch.webp" width="320" height="612" alt="" loading="lazy" decoding="async">
       </aside>
       <div class="pl-body"></div>
     </div>
@@ -470,8 +555,8 @@
 
 <script src="shared.js" defer></script>
 <script src="analytics.js" defer></script>
-<script src="paper.js" defer></script>
-<script src="planner.js" defer></script>
-<script src="agent.js" defer></script>
+<script src="paper.js?v=20261204" defer></script>
+<script src="planner.js?v=20261204" defer></script>
+<script src="agent.js?v=20261204" defer></script>
 </body>
 </html>

@@ -12,7 +12,7 @@
   <link rel="preload" as="font" type="font/woff2" href="fonts/instrument-sans-latin-wght-normal.woff2" crossorigin />
   <link rel="preload" as="font" type="font/woff2" href="fonts/dm-mono-500.woff2" crossorigin />
   <link rel="stylesheet" href="shared.css" />
-  <link rel="stylesheet" href="paper.css" />
+  <link rel="stylesheet" href="paper.css?v=20261204" />
   <script>document.documentElement.classList.add('js')</script>
   <style>
 
@@ -101,10 +101,29 @@
         "@type": "Place",
         "name": "New York, NY"
       },
-      "areaServed": {
-        "@type": "Country",
-        "name": "United States"
-      },
+      "areaServed": [
+        {"@type": "Country", "name": "United States"},
+        {"@type": "City", "name": "New York, NY"},
+        {"@type": "City", "name": "Los Angeles, CA"},
+        {"@type": "City", "name": "Chicago, IL"},
+        {"@type": "City", "name": "Dallas, TX"},
+        {"@type": "City", "name": "Houston, TX"},
+        {"@type": "City", "name": "Miami, FL"},
+        {"@type": "City", "name": "Boston, MA"},
+        {"@type": "City", "name": "San Francisco, CA"},
+        {"@type": "City", "name": "Atlanta, GA"},
+        {"@type": "City", "name": "Washington, DC"},
+        {"@type": "City", "name": "São Paulo, Brazil"},
+        {"@type": "City", "name": "Mexico City, Mexico"},
+        {"@type": "City", "name": "Bogotá, Colombia"},
+        {"@type": "City", "name": "Santiago, Chile"},
+        {"@type": "City", "name": "Buenos Aires, Argentina"},
+        {"@type": "City", "name": "Lima, Peru"},
+        {"@type": "City", "name": "Monterrey, Mexico"},
+        {"@type": "City", "name": "Guadalajara, Mexico"},
+        {"@type": "City", "name": "Panama City, Panama"},
+        {"@type": "City", "name": "San José, Costa Rica"}
+      ],
       "knowsAbout": [
         "AI agents",
         "workflow automation",
@@ -353,7 +372,7 @@
       <div class="footer-col"><p class="fh">Company</p><ul><li><a href="about.html">About</a></li><li><a href="blog.html">Blog</a></li><li><a href="ai-roi-calculator.html">ROI Calculator</a></li><li><a href="contact.html">Contact</a></li></ul></div><div class="footer-col"><p class="fh">Get Started</p><ul><li><a href="contact.html">Book a Consultation</a></li><li><a href="mailto:derek@aismartr.com">derek@aismartr.com</a></li><li><a href="https://www.linkedin.com/company/ai-smartr/" target="_blank">LinkedIn</a></li></ul></div></div><div class="footer-bottom"><span class="footer-copy">&copy; 2026 AI Smartr. All rights reserved.</span></div></div></footer>
 <script src="shared.js" defer></script>
 <script src="analytics.js" defer></script>
-<script src="planner.js" defer></script>
-<script src="agent.js" defer></script>
+<script src="planner.js?v=20261204" defer></script>
+<script src="agent.js?v=20261204" defer></script>
 </body>
 </html>
