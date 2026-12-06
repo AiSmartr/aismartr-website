@@ -238,6 +238,11 @@
     c.addEventListener('keydown', function (e) { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); go2(); } });
   });
 
+  /* services page: "Start with ..." buttons open the worksheet with that service picked */
+  document.querySelectorAll('[data-plan-service]').forEach(function (b) {
+    b.addEventListener('click', function () { open({ service: b.getAttribute('data-plan-service'), from: 'service_glance' }); });
+  });
+
   /* booking links on every page open the worksheet (the contact page keeps its own calendar; footer links stay plain) */
   document.addEventListener('click', function (e) {
     var a = e.target.closest && e.target.closest('a[href]');
