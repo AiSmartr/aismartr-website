@@ -585,3 +585,25 @@ body.paper .sb-points li::before{content:'';flex:0 0 auto;width:9px;height:5px;m
   .sb-before{font-size:14.5px;}
   body.paper .sb-points{grid-template-columns:minmax(0,1fr);}
 }
+
+/* ---------- services: How It Works as four sketched steps ---------- */
+body.paper .how .steps{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));margin-top:48px;border-top:1.5px solid var(--gf);}
+body.paper .how .step{display:block;position:relative;padding:30px 26px 8px;border-top:0;border-bottom:0;border-left:1px solid var(--rule);}
+body.paper .how .step:first-child{border-left:0;padding-left:0;}
+body.paper .how .step::after{content:'';position:absolute;top:-6.5px;left:-6px;width:11px;height:11px;border-radius:50%;box-sizing:border-box;background:var(--paper);border:1.5px solid var(--gf);}
+body.paper .how .step:first-child::after{left:0;}
+body.paper .how .step:last-child::after{background:var(--oxblood);border-color:var(--oxblood);}
+body.paper .how .step-num{font-family:var(--serif);font-weight:400;font-size:40px;color:var(--oxblood);line-height:1;}
+body.paper .how .step-dw{display:block;width:100%;max-width:240px;height:auto;margin:14px 0 10px;}
+body.paper .how .step-title{font-family:var(--serif);font-weight:500;font-size:25px;text-transform:none;color:var(--ink);margin-bottom:8px;}
+body.paper .how .step-desc{font-size:15.5px;line-height:1.6;}
+@media(max-width:1000px){
+  body.paper .how .steps{grid-template-columns:repeat(2,minmax(0,1fr));}
+  body.paper .how .step:nth-child(3){border-left:0;padding-left:0;}
+  body.paper .how .step::after{display:none;}
+}
+@media(max-width:640px){
+  body.paper .how .steps{grid-template-columns:minmax(0,1fr);border-top:0;}
+  body.paper .how .step{border-left:0;padding:0 0 32px;margin-bottom:28px;border-bottom:1px solid var(--rule);}
+  body.paper .how .step-dw{max-width:260px;}
+}
