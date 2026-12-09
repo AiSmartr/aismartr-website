@@ -1,5 +1,5 @@
 /* The live squid: a chat agent on every page. It answers from the site, opens the booking
-   calendar inside the chat, and can pass a lead to Derek. The conversation lives in the tab
+   calendar inside the chat, and can pass a lead to our team. The conversation lives in the tab
    (sessionStorage), so it follows the reader from page to page. */
 (function () {
   var ENDPOINT = window.AI_AGENT_URL || 'https://agent.aismartr.com/chat';
@@ -7,7 +7,7 @@
   var KEY = 'ai-squid-chat';
   var page = location.pathname.split('/').pop() || 'index.html';
   var track = function (n, p) { if (window.aiTrack) window.aiTrack(n, p); };
-  var GREETING = "Hi, I'm the AI Smartr squid. Ask me what we build, how a first project works, or what AI could take off your team's plate. When you're ready, I can put a call on Derek's calendar right here.";
+  var GREETING = "Hi, I'm the AI Smartr squid. Ask me what we build, how a first project works, or what AI could take off your team's plate. When you're ready, I can put a call on our calendar right here.";
   var CHIPS = ['What do you build?', 'How does a first build work?', 'Book a call'];
 
   var state = { messages: [], log: [] }; // messages: API history; log: what the reader sees
@@ -32,7 +32,7 @@
     '<form class="sq-form"><label class="sq-sr" for="sq-in">Your message</label>' +
     '<textarea id="sq-in" rows="1" maxlength="1200" placeholder="Ask about your workflow..." autocomplete="off"></textarea>' +
     '<button type="submit" class="sq-send" aria-label="Send">&rarr;</button></form>' +
-    '<p class="sq-fine">AI agent. It can make mistakes, so Derek confirms details on the call.</p>';
+    '<p class="sq-fine">AI agent. It can make mistakes, so we confirm details on the call.</p>';
   document.body.appendChild(launcher); document.body.appendChild(panel);
 
   var log = panel.querySelector('.sq-log'), chips = panel.querySelector('.sq-chips');
@@ -99,8 +99,8 @@
   /* ---- talking to the agent ---- */
   function fail(why) {
     var d = bubble('sq', why === 'busy'
-      ? "I'm getting a lot of questions right now. You can still grab a time with Derek directly."
-      : "I lost my connection for a second. You can try again, or grab a time with Derek directly.");
+      ? "I'm getting a lot of questions right now. You can still grab a time with us directly."
+      : "I lost my connection for a second. You can try again, or grab a time with us directly.");
     var b = document.createElement('button'); b.type = 'button'; b.className = 'sq-fallback'; b.textContent = 'Open the calendar';
     b.addEventListener('click', function () { showCal('From the website chat (' + page + '): the visitor asked to book.'); });
     d.appendChild(b);
