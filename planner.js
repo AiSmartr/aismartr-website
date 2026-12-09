@@ -57,7 +57,7 @@
     { key: 'service', q: 'What do you want to fix first?', hint: 'Pick the one that would help most. We can cover the rest on the call.', type: 'one', opts: function () { return SERVICES; } },
     { key: 'industry', q: 'What kind of firm are you?', type: 'one', opts: function () { return [{ label: 'Real estate' }, { label: 'Finance' }, { label: 'Legal' }, { label: 'Professional services' }, { label: 'Something else' }]; } },
     { key: 'pains', q: 'Where does the time go today?', hint: 'Pick any that sound familiar.', type: 'many', opts: function (a) { return (PAINS[a.service] || PAINS['Workflow Automation']).map(function (l) { return { label: l }; }); }, other: true },
-    { key: 'team', q: 'How many people work at your firm?', type: 'one', opts: function () { return [{ label: '50 to 100' }, { label: '101 to 250' }, { label: '251 to 1,000' }, { label: 'More than 1,000' }]; } },
+    { key: 'team', q: 'How many people work at your firm?', type: 'one', opts: function () { return [{ label: 'Under 50' }, { label: '50 to 250' }, { label: '251 to 1,000' }, { label: 'More than 1,000' }]; } },
     { key: 'offer', q: 'Pick your starting point.', hint: 'You get a clear price on the call before you commit to anything.', type: 'one', opts: function () { return OFFERS; } },
     { key: 'book', q: 'Book your free 30 minutes.', type: 'book' }
   ];
