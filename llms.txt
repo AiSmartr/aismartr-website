@@ -46,7 +46,7 @@ Figures from third-party studies (they are not AI Smartr client results): 171% i
 
 ## Process
 
-1. Free 30-minute discovery consultation to find the highest-value AI opportunities
+1. Complimentary 30-minute discovery consultation to find the highest-value AI opportunities
 2. Solution architecture scoped to your goals, budget, and existing tech stack
 3. Build and integration, with most implementations live within one week
 4. Ongoing monitoring, optimization, and support
@@ -70,4 +70,4 @@ Full text of the industry pages and every post: https://aismartr.com/llms-full.t
 - [Services](https://aismartr.com/services.html): Detailed breakdown of each AI service
 - [About](https://aismartr.com/about.html): Mission, values, and how we work
 - [Blog](https://aismartr.com/blog.html): Practical AI guides and strategies for businesses
-- [Contact](https://aismartr.com/contact.html): Book a free 30-minute consultation
+- [Contact](https://aismartr.com/contact.html): Book a complimentary 30-minute consultation

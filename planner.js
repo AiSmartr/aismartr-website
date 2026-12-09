@@ -59,7 +59,7 @@
     { key: 'pains', q: 'Where does the time go today?', hint: 'Pick any that sound familiar.', type: 'many', opts: function (a) { return (PAINS[a.service] || PAINS['Workflow Automation']).map(function (l) { return { label: l }; }); }, other: true },
     { key: 'team', q: 'How many people work at your firm?', type: 'one', opts: function () { return [{ label: 'Under 50' }, { label: '50 to 250' }, { label: '251 to 1,000' }, { label: 'More than 1,000' }]; } },
     { key: 'offer', q: 'Pick your starting point.', hint: 'You get a clear price on the call before you commit to anything.', type: 'one', opts: function () { return OFFERS; } },
-    { key: 'book', q: 'Book your free 30 minutes.', type: 'book' }
+    { key: 'book', q: 'Book your complimentary 30 minutes.', type: 'book' }
   ];
   var NOTE = { ctx: 'From the article', service: 'Wants to fix first', industry: 'Firm', pains: 'Time goes to', team: 'Team size', offer: 'Starting point' };
   var STEP_OF = { service: 0, industry: 1, pains: 2, team: 3, offer: 4 };
@@ -267,7 +267,7 @@
       card.setAttribute('aria-label', 'Quick question');
       var h = '<span class="pp-ask-tag">One quick question</span><p class="pp-ask-q">' + esc(topic.q) + '</p><div class="pp-ask-opts">';
       topic.a.forEach(function (o, n) { h += '<button type="button" class="pp-ask-opt" aria-pressed="false" data-n="' + n + '">' + CHECK + '<span>' + esc(o[0]) + '</span></button>'; });
-      h += '</div><p class="pp-ask-foot">Your answer starts a short worksheet that ends with a free 30-minute call. No email needed.</p>';
+      h += '</div><p class="pp-ask-foot">Your answer starts a short worksheet that ends with a complimentary 30-minute call. No email needed.</p>';
       card.innerHTML = h;
       spot.parentNode.insertBefore(card, where === 'before' ? spot : spot.nextSibling);
       card.addEventListener('click', function (e) {
