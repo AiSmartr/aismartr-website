@@ -1,6 +1,6 @@
 # AI Smartr
 
-> AI Smartr is a full-service AI automation company. We build AI agents for real estate, finance, legal, and professional services firms (customer support, sales and marketing, finance and back office, IT operations), plus custom workflows, integrations, AI apps, and fine-tuned models for professionals, small businesses, and mid-market companies. We save businesses time, money, and headaches by replacing manual bottlenecks with automated systems.
+> AI Smartr is a full-service AI automation company. We build AI agents for real estate, finance, legal, and professional services firms (customer support, sales and marketing, finance and back office, IT operations), plus custom workflows, integrations, AI apps, and fine-tuned models for mid-market companies and larger firms with teams of 50 or more. We save businesses time, money, and headaches by replacing manual bottlenecks with automated systems.
 
 ## The 48-Hour Demo
 
@@ -8,7 +8,7 @@ Send us 5 documents. See your AI agent in 48 hours. A working demo (proof of con
 
 ## Who We Are
 
-AI Smartr builds for real estate, finance, legal, and professional services firms, from independent practices and small businesses (1 to 50 employees) to mid-market companies (51 to 500 employees). We design, build, deploy, and manage AI solutions end to end, so you get one partner instead of a one-time vendor.
+AI Smartr builds for real estate, finance, legal, and professional services firms, with teams of 50 or more, from mid-market companies (50 to 500 employees) to larger multi-office firms. We design, build, deploy, and manage AI solutions end to end, so you get one partner instead of a one-time vendor.
 
 Contact: https://aismartr.com/contact.html
 LinkedIn: https://www.linkedin.com/company/ai-smartr/

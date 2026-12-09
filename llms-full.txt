@@ -361,7 +361,7 @@ AI agents for law firms handle intake, drafting support, deadlines, and billing 
 
 #### Does it connect to our practice management software?We connect to the tools you already use, and we confirm the options for your systems on the first call.
 
-#### Is this only for large firms?No. Solo attorneys and small firms often feel the admin load most. We scope the build to your size.
+#### What size firm is this for?Firms with 50 or more attorneys and staff, where intake, billing, and document work add up fastest. We scope the build to your size.
 
  Read Next
 
@@ -513,7 +513,7 @@ We build AI agents for New York real estate, finance, legal, and professional se
 
 #### Speed wins the clientA prospect who waits for an answer calls the next firm. Agents reply in seconds, day or night, and hand your people a qualified conversation.
 
-#### Small teams, big volumeIntake, scheduling, paperwork, and follow-up pile up faster than a lean team can clear them. Agents take that layer so your people take the calls that matter.
+#### Big teams, bigger volumeIntake, scheduling, paperwork, and follow-up pile up faster than even a 50-person team can clear them. Agents take that layer so your people take the calls that matter.
 
 #### Trust is the productClients hand you their money, their legal problems, and their biggest purchase. Every agent we build has approval gates and a full log, so your people stay in charge.
 
@@ -3476,6 +3476,6 @@ Short answerA solo professional can aim to get 16 to 20 hours a week back with a
  Setup takes 30 days. The payoff keeps running.
 
 #### Want help building your automation system?
- We work with solo professionals and small teams to build AI systems that run the back end so they can focus on the front.
+ We build these systems for firms of 50 people and up, so your team runs the front and the agents run the back end.
 
  Book a Free Call
